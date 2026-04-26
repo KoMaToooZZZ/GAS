@@ -1,0 +1,31 @@
+# requirements.txt
+# Полный список зависимостей для бэкенда GAS Humidity System
+
+# Основной фреймворк API
+fastapi
+uvicorn
+
+# База данных PostgreSQL + ORM
+sqlalchemy
+asyncpg
+
+# Работа с данными
+pandas
+numpy
+
+# HTTP клиент для GraphQL
+httpx
+
+# Валидация и конфигурация
+pydantic
+pydantic-settings
+
+# Переменные окружения
+python-dotenv
+
+# Тестирование (ОБЯЗАТЕЛЬНО для ВКР)
+pytest
+pytest-asyncio
+
+# Миграции БД (рекомендуется)
+alembic
